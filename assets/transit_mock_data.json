@@ -1,0 +1,124 @@
+{
+  "active_transports": [
+    {
+      "special_id": "B-101",
+      "type": "Bus",
+      "vehicle_number": "UP14-AT-4512",
+      "location_string": "NH-9 (Delhi-Meerut Expressway), Indirapuram, Ghaziabad",
+      "lat": 28.6272,
+      "lng": 77.3724
+    },
+    {
+      "special_id": "B-102",
+      "type": "Bus",
+      "vehicle_number": "DL-1PC-9921",
+      "location_string": "Inner Ring Road, Lajpat Nagar, New Delhi",
+      "lat": 28.5677,
+      "lng": 77.2433
+    },
+    {
+      "special_id": "B-103",
+      "type": "Bus",
+      "vehicle_number": "UP14-BT-0899",
+      "location_string": "Delhi-Meerut Road (NH-34), Muradnagar, Ghaziabad",
+      "lat": 28.7667,
+      "lng": 77.5000
+    },
+    {
+      "special_id": "B-104",
+      "type": "Bus",
+      "vehicle_number": "DL-1PD-3401",
+      "location_string": "Mathura Road (NH-44), Ashram Chowk, New Delhi",
+      "lat": 28.5733,
+      "lng": 77.2600
+    },
+    {
+      "special_id": "B-105",
+      "type": "Bus",
+      "vehicle_number": "UP14-AT-7765",
+      "location_string": "Link Road, Vasundhara Sector 1, Ghaziabad",
+      "lat": 28.6622,
+      "lng": 77.3675
+    },
+    {
+      "special_id": "B-106",
+      "type": "Bus",
+      "vehicle_number": "DL-1PB-1122",
+      "location_string": "Outer Ring Road, Pitampura, New Delhi",
+      "lat": 28.7031,
+      "lng": 77.1326
+    },
+    {
+      "special_id": "B-107",
+      "type": "Bus",
+      "vehicle_number": "UP14-CT-9011",
+      "location_string": "GT Road, Sahibabad Industrial Area, Ghaziabad",
+      "lat": 28.6650,
+      "lng": 77.3486
+    },
+    {
+      "special_id": "B-108",
+      "type": "Bus",
+      "vehicle_number": "DL-1PC-5544",
+      "location_string": "Vikas Marg, Preet Vihar, New Delhi",
+      "lat": 28.6369,
+      "lng": 77.2965
+    },
+    {
+      "special_id": "B-109",
+      "type": "Bus",
+      "vehicle_number": "UP14-AT-2233",
+      "location_string": "Loni Road, DLF Ankur Vihar, Ghaziabad",
+      "lat": 28.7249,
+      "lng": 77.2753
+    },
+    {
+      "special_id": "B-110",
+      "type": "Bus",
+      "vehicle_number": "DL-1PD-8877",
+      "location_string": "Aurobindo Marg, Hauz Khas, New Delhi",
+      "lat": 28.5494,
+      "lng": 77.2001
+    },
+    {
+      "special_id": "T-101",
+      "type": "Train",
+      "vehicle_number": "12004 (Loco: WAP7-302)",
+      "location_string": "Platform 4, New Delhi Railway Station (NDLS), New Delhi",
+      "lat": 28.6429,
+      "lng": 77.2191
+    },
+    {
+      "special_id": "T-102",
+      "type": "Train",
+      "vehicle_number": "12582 (Loco: WAP4-221)",
+      "location_string": "Main Line Track, Ghaziabad Junction, Ghaziabad",
+      "lat": 28.6534,
+      "lng": 77.4273
+    },
+    {
+      "special_id": "T-103",
+      "type": "Train",
+      "vehicle_number": "12423 (Loco: WAP7-399)",
+      "location_string": "Track 2, Anand Vihar Terminal, New Delhi",
+      "lat": 28.6475,
+      "lng": 77.3150
+    },
+    {
+      "special_id": "T-104",
+      "type": "Train",
+      "vehicle_number": "04440 (EMU Local)",
+      "location_string": "Platform 1, Sahibabad Junction, Ghaziabad",
+      "lat": 28.6653,
+      "lng": 77.3481
+    },
+    {
+      "special_id": "T-105",
+      "type": "Train",
+      "vehicle_number": "12229 (Loco: WDP4-112)",
+      "location_string": "Down Line, Nizamuddin Railway Station, New Delhi",
+      "lat": 28.5888,
+      "lng": 77.2536
+    }
+  ]
+}
